@@ -1,0 +1,22 @@
+<div class="box-content">
+
+  <p>
+    <button (click)="login()" style="background-color: #0ec56f;">login</button>
+
+    <button (click)="isAuthenticated()">Is Authenticated?</button>
+    <button (click)="getToken()">Get token</button>
+    <button (click)="getTokenParsed()">Get Token Parsed</button>
+    <button (click)="getTokenParsed()">Decode JWT Token</button>
+
+    <button (click)="logout()" style="background-color: #c71616;">Logout</button>
+  </p>
+  <br><br><br>
+  <h3>Info connection</h3>
+  <p style="color: #e56509;">
+    {{ accessInfo }}
+  </p>
+
+
+  <router-outlet />
+
+</div>
