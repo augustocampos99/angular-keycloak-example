@@ -7,9 +7,9 @@ const localhostCondition = createInterceptorCondition<IncludeBearerTokenConditio
 export const authKeycloakProvide: ProvideKeycloakOptions = 
 {
       config: {
-        clientId: 'gestao.bioapi',
-        realm: 'biometria',
-        url: 'https://rhsso.idp-dev.sp.gov.br/auth'
+        clientId: 'client-id-name',
+        realm: 'realm-name',
+        url: 'https://keycloakdomain.com/auth'
       },
       initOptions: {
         onLoad: 'check-sso',
